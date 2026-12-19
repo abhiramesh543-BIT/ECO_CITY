@@ -1,0 +1,9 @@
+{
+  "name": "eco-city-site",
+  "version": "1.0.0",
+  "description": "Eco City - water treatment, solar and EV installation management system",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
